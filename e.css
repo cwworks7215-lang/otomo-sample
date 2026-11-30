@@ -34,3 +34,4 @@ h1,h2,h3,.hd-name,.d-name{font-family:"Klee One",cursive;font-weight:600}
 .fixbar a{border-radius:24px;text-align:center;text-decoration:none;font-weight:700;padding:12px 4px;font-size:14px}.fb-main{flex:3;background:var(--gr);color:#fff}.fb-line{flex:1;border:2px solid var(--gr)}.fb-map{flex:.8;border:1px solid var(--ln);color:var(--tx);font-size:12px!important}
 @media(min-width:760px){body{max-width:760px;margin:0 auto}}
 .director img.d-ph{object-position:60% 20%}
+.fa-lead{font-family:"Klee One";font-size:21px;font-weight:600;color:#3b5a3f;text-align:center;line-height:1.6;margin:0 0 10px}.fa-list{padding-left:1.2em;margin:8px 0}.fa-list li{margin:4px 0}
