@@ -16,7 +16,7 @@ img{max-width:100%;display:block}a{color:var(--gr)}h1,h2,h3,.hd-name,.d-name{fon
 .sec h2{display:inline-block;margin:0 0 20px;font-size:24px;border:1px solid var(--gr);padding:4px 16px}
 .worry{background:var(--lt)}.worry-list{list-style:none;margin:0;padding:0}.worry-list li{padding:10px 0;border-bottom:1px solid #d6cdb0}.worry-list li::before{content:"―　";color:var(--gr)}.sec-p{font-size:15px}
 .v{padding:16px 0;border-bottom:1px solid #d6cdb0}.v h3{margin:0;font-size:21px}.v h3 span{font-size:30px;margin-right:12px;color:#8a9b7d}.v p{margin:4px 0 0;font-size:15px}
-.director{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:end}.director img{border-radius:200px 200px 0 0;aspect-ratio:3/4;object-fit:cover}.director p{margin:0;font-size:14px}.d-name{font-size:26px!important}.d-role{font-size:12px!important}.more{display:inline-block;margin-top:8px;font-size:13px;border-bottom:1px solid}
+.director{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:center}.director img{border-radius:200px 200px 0 0;aspect-ratio:3/4;object-fit:cover}.director p{margin:0;font-size:14px}.d-name{font-size:26px!important}.d-role{font-size:12px!important}.more{display:inline-block;margin-top:8px;font-size:13px;border-bottom:1px solid}
 .price{background:var(--lt)}.m-row{display:flex;flex-wrap:wrap;align-items:baseline;padding:14px 0;border-bottom:1px solid #cfc5a6}.m-name{font-family:"Zen Old Mincho";font-weight:700;font-size:18px;margin-right:10px}.m-time{font-size:13px}.m-price{margin-left:auto;font-size:22px;font-family:"Zen Old Mincho";font-weight:700}.m-price small{font-size:11px}
 .small{font-size:12px}
 .flow-2{display:grid}.f{border-left:3px solid var(--gr);padding:4px 0 4px 14px;margin-bottom:14px}.f h3{margin:0;font-size:20px}.f p{margin:0;font-size:15px}
@@ -31,5 +31,5 @@ img{max-width:100%;display:block}a{color:var(--gr)}h1,h2,h3,.hd-name,.d-name{fon
 .fixbar{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--bg);border-top:1px solid var(--gr);z-index:9}
 .fixbar a{text-align:center;text-decoration:none;font-weight:700;padding:16px 4px;font-size:14px}.fb-main{flex:3;background:var(--gr);color:#fff}.fb-line{flex:1;border-right:1px solid #d6cdb0}.fb-map{flex:.8;font-size:12px!important}
 @media(min-width:760px){body{max-width:760px;margin:0 auto}}
-.director img.d-ph{object-position:60% 20%}
 .fascia{background:var(--gr);color:#fff}.fascia h2{border-color:#fff}.fascia a{color:#fff}.fa-lead{font-family:"Zen Old Mincho";font-size:22px;font-weight:700;line-height:1.6;margin:0 0 10px}.fa-list{list-style:none;padding:0}.fa-list li{border-top:1px solid rgba(255,255,255,.3);padding:8px 0}
+.director img{object-position:center top}
