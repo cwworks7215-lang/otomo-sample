@@ -1,0 +1,33 @@
+:root{--bg:#fbf8eb;--lt:#efe9d4;--gr:#1f4a32;--tx:#22392b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:"Zen Kaku Gothic New",sans-serif;font-size:16px;line-height:2;padding-bottom:72px;letter-spacing:.04em}
+img{max-width:100%;display:block}a{color:var(--gr)}h1,h2,h3,.hd-name,.d-name{font-family:"Zen Old Mincho",serif;font-weight:700}
+.hd{padding:0 0 20px;text-align:center;border-top:6px solid var(--gr)}.hd-top{margin:0;padding:6px 10px;font-size:11px;text-align:left;border-bottom:1px solid #d6cdb0}
+.hd-logo{margin:26px auto 8px;display:flex;flex-direction:column;align-items:center}.hd-logo img{width:86px}.hd-name{margin:6px 0 0;font-size:30px;line-height:1.35;letter-spacing:.3em}
+.hd-addr{font-size:12px;line-height:1.8;margin:0;padding:0 20px}
+.mv{position:relative}.mv img{width:100%;height:440px;object-fit:cover;object-position:center 30%}
+.mv-tag{position:absolute;right:0;bottom:24px;margin:0;background:var(--gr);color:#fff;font-family:"Zen Old Mincho";font-size:17px;line-height:1.6;padding:12px 18px}
+.lead{padding:34px 22px 8px}.lead h1{margin:0 0 12px;font-size:28px;line-height:1.5;border-left:3px solid var(--gr);padding-left:14px}.lead p{margin:0;font-size:15px}
+.rsv{margin:26px 18px;padding:0;text-align:center}
+.btn-main{display:block;background:var(--gr);color:#fff;text-decoration:none;padding:18px 10px 12px;border-radius:2px}.b1{display:block;font-size:20px;font-weight:700;letter-spacing:.08em}.b2{display:block;font-size:11px;opacity:.85}
+.rsv-note{font-size:13px;margin:10px 0 14px}
+.btn-line{display:block;border:1px solid var(--gr);padding:12px;font-size:14px;text-decoration:none;background:#fff}
+.rsv-tel{font-size:12px;margin:12px 0 0}.rsv-tel a{font-size:14px}
+.sec{padding:44px 22px;border-top:1px solid #d6cdb0}
+.sec h2{display:inline-block;margin:0 0 20px;font-size:24px;border:1px solid var(--gr);padding:4px 16px}
+.worry{background:var(--lt)}.worry-list{list-style:none;margin:0;padding:0}.worry-list li{padding:10px 0;border-bottom:1px solid #d6cdb0}.worry-list li::before{content:"―　";color:var(--gr)}.sec-p{font-size:15px}
+.v{padding:16px 0;border-bottom:1px solid #d6cdb0}.v h3{margin:0;font-size:21px}.v h3 span{font-size:30px;margin-right:12px;color:#8a9b7d}.v p{margin:4px 0 0;font-size:15px}
+.director{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:end}.director img{border-radius:200px 200px 0 0;aspect-ratio:3/4;object-fit:cover}.director p{margin:0;font-size:14px}.d-name{font-size:26px!important}.d-role{font-size:12px!important}.more{display:inline-block;margin-top:8px;font-size:13px;border-bottom:1px solid}
+.price{background:var(--lt)}.m-row{display:flex;flex-wrap:wrap;align-items:baseline;padding:14px 0;border-bottom:1px solid #cfc5a6}.m-name{font-family:"Zen Old Mincho";font-weight:700;font-size:18px;margin-right:10px}.m-time{font-size:13px}.m-price{margin-left:auto;font-size:22px;font-family:"Zen Old Mincho";font-weight:700}.m-price small{font-size:11px}
+.small{font-size:12px}
+.flow-2{display:grid}.f{border-left:3px solid var(--gr);padding:4px 0 4px 14px;margin-bottom:14px}.f h3{margin:0;font-size:20px}.f p{margin:0;font-size:15px}
+.flow .rsv,.faq .rsv{margin:26px 0 0}
+.voice img{width:100%}.rev{display:grid;gap:8px}.rev a{display:block;border:1px solid var(--gr);padding:10px;text-align:center;font-size:14px;text-decoration:none;background:#fff}
+.access{background:var(--lt)}.acc-ph img{width:100%;margin-bottom:6px;aspect-ratio:16/10;object-fit:cover}.acc-addr{font-weight:700;font-family:"Zen Old Mincho"}
+.mapbox a{display:block;text-align:center;background:var(--gr);color:#fff;padding:14px;text-decoration:none}
+.h3{font-size:19px;margin:24px 0 6px}.hours{width:100%;border-collapse:collapse;font-size:14px;background:var(--bg)}.hours th,.hours td{border:1px solid #cfc5a6;padding:6px 10px}.hours th{width:3em;background:var(--gr);color:#fff;font-weight:500}
+.qa{border-bottom:1px solid #d6cdb0;padding:12px 0}.qa summary{font-weight:700;cursor:pointer;font-family:"Zen Old Mincho"}.qa summary::before{content:"問　";color:#8a9b7d}.qa p{margin:6px 0 0;font-size:15px}
+.ft{background:var(--gr);color:#fff;text-align:center;padding:26px 14px;font-size:13px}.ft a{color:#fff;margin:0 6px}.ft-name{font-family:"Zen Old Mincho";font-size:22px;margin:0;letter-spacing:.2em}
+.sample-note{background:var(--gr);color:#c9d6c8;margin:0;padding:0 14px 16px;font-size:11px;text-align:center}
+.fixbar{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--bg);border-top:1px solid var(--gr);z-index:9}
+.fixbar a{text-align:center;text-decoration:none;font-weight:700;padding:16px 4px;font-size:14px}.fb-main{flex:3;background:var(--gr);color:#fff}.fb-line{flex:1;border-right:1px solid #d6cdb0}.fb-map{flex:.8;font-size:12px!important}
+@media(min-width:760px){body{max-width:760px;margin:0 auto}}
